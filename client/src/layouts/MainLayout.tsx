@@ -1,7 +1,7 @@
 import { Outlet, Link, useLocation } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useState, useEffect } from 'react'
-import { ROUTES } from '../shared/constants/routes'
+
 
 export function MainLayout() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)

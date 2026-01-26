@@ -49,7 +49,7 @@ export default function Hero() {
             >
               ✌️
             </motion.span>
-            Hi There! I'm Onyedika
+            Hi There! I'm Emil
           </div>
 
           {/* Başlıq */}

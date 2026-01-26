@@ -1,4 +1,4 @@
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, type Variants } from "framer-motion";
 import { useRef } from "react";
 
 /** —— SVG Icon helpers —— */
@@ -10,44 +10,44 @@ const GitHubIcon = () => (
 
 const LinkedInIcon = () => (
   <svg viewBox="0 0 24 24" className="w-8 h-8" fill="currentColor" aria-hidden>
-    <path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5ZM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.64 4.78 6.07V21h-4v-5.3c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.38-2.03 2.8V21H9z"/>
+    <path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5ZM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.64 4.78 6.07V21h-4v-5.3c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.38-2.03 2.8V21H9z" />
   </svg>
 );
 
 const TwitterIcon = () => (
   <svg viewBox="0 0 24 24" className="w-8 h-8" fill="currentColor" aria-hidden>
-    <path d="M22.46 6c-.77.35-1.6.59-2.46.69a4.27 4.27 0 0 0 1.87-2.36 8.53 8.53 0 0 1-2.71 1.03 4.25 4.25 0 0 0-7.37 3.88A12.08 12.08 0 0 1 3.15 4.9a4.24 4.24 0 0 0 1.32 5.67 4.22 4.22 0 0 1-1.92-.53v.05a4.26 4.26 0 0 0 3.41 4.17 4.3 4.3 0 0 1-1.91.07 4.26 4.26 0 0 0 3.98 2.96A8.53 8.53 0 0 1 2 19.54a12.03 12.03 0 0 0 6.53 1.92c7.84 0 12.13-6.5 12.13-12.13 0-.18-.01-.35-.02-.53A8.65 8.65 0 0 0 22.46 6Z"/>
+    <path d="M22.46 6c-.77.35-1.6.59-2.46.69a4.27 4.27 0 0 0 1.87-2.36 8.53 8.53 0 0 1-2.71 1.03 4.25 4.25 0 0 0-7.37 3.88A12.08 12.08 0 0 1 3.15 4.9a4.24 4.24 0 0 0 1.32 5.67 4.22 4.22 0 0 1-1.92-.53v.05a4.26 4.26 0 0 0 3.41 4.17 4.3 4.3 0 0 1-1.91.07 4.26 4.26 0 0 0 3.98 2.96A8.53 8.53 0 0 1 2 19.54a12.03 12.03 0 0 0 6.53 1.92c7.84 0 12.13-6.5 12.13-12.13 0-.18-.01-.35-.02-.53A8.65 8.65 0 0 0 22.46 6Z" />
   </svg>
 );
 
 const CalendlyIcon = () => (
   <svg viewBox="0 0 24 24" className="w-8 h-8" fill="currentColor" aria-hidden>
-    <path d="M8 2a1 1 0 0 0-1 1v1H5a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3h-2V3a1 1 0 1 0-2 0v1H9V3a1 1 0 0 0-1-1ZM4 9h16v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9Z"/>
+    <path d="M8 2a1 1 0 0 0-1 1v1H5a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3h-2V3a1 1 0 1 0-2 0v1H9V3a1 1 0 0 0-1-1ZM4 9h16v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9Z" />
   </svg>
 );
 
 const TelegramIcon = () => (
   <svg viewBox="0 0 24 24" className="w-8 h-8" fill="currentColor" aria-hidden>
-    <path d="M9.04 15.08 8.87 19l2.94-2.72 4.87 3.56c.56.26 1.03.13 1.17-.52l2.12-9.96c.22-.96-.37-1.34-1.02-1.11l-13.3 5.14c-.91.35-.89.86-.16 1.09l3.41 1.06 7.92-4.95-6.78 5.49Z"/>
+    <path d="M9.04 15.08 8.87 19l2.94-2.72 4.87 3.56c.56.26 1.03.13 1.17-.52l2.12-9.96c.22-.96-.37-1.34-1.02-1.11l-13.3 5.14c-.91.35-.89.86-.16 1.09l3.41 1.06 7.92-4.95-6.78 5.49Z" />
   </svg>
 );
 
-/** —— Links (GitHub xüsusi stillə) —— */
+/** —— Links —— */
 const links = [
   {
     label: "Github",
-    href: "https://github.com/your-username",
+    href: "https://github.com/qasimovemil",
     bg: "bg-gradient-to-r from-[#333] to-[#222]",
     hoverBg: "hover:from-[#444] hover:to-[#333]",
     right: (
-      <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-md transition group-hover:shadow-[0_0_22px_rgba(255,255,255,.65)] group-hover:scale-110">
+      <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-md group-hover:shadow-[0_0_22px_rgba(255,255,255,.65)]">
         <GitHubIcon />
       </div>
     ),
   },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/your-username",
+    href: "https://www.linkedin.com/in/emilqasimov?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
     bg: "bg-gradient-to-r from-[#0a66c2] to-[#0856a3]",
     hoverBg: "hover:from-[#0c75d6] hover:to-[#0963b5]",
     right: <LinkedInIcon />,
@@ -79,102 +79,78 @@ export default function Connect() {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.3 });
 
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
       transition: {
-        when: "beforeChildren",
+        when: "beforeChildren" as const,
         staggerChildren: 0.1,
-        duration: 0.6
-      }
-    }
+        duration: 0.6,
+      },
+    },
   };
 
-  const titleVariants = {
+  const titleVariants: Variants = {
     hidden: { opacity: 0, y: -30, scale: 0.9 },
     visible: {
       opacity: 1,
       y: 0,
       scale: 1,
       transition: {
-        type: "spring",
+        type: "spring" as const,
         stiffness: 100,
         damping: 15,
-        duration: 0.8
-      }
-    }
+      },
+    },
   };
 
-  const cardVariants = {
-    hidden: { 
-      opacity: 0, 
-      y: 50, 
-      scale: 0.9,
-      rotateX: 15
-    },
+  const cardVariants: Variants = {
+    hidden: { opacity: 0, y: 40, scale: 0.96 },
     visible: {
       opacity: 1,
       y: 0,
       scale: 1,
-      rotateX: 0,
       transition: {
-        type: "spring",
-        stiffness: 80,
-        damping: 20
-      }
-    }
+        type: "spring" as const,
+        stiffness: 90,
+        damping: 18,
+      },
+    },
   };
 
   return (
     <section className="relative py-24 overflow-hidden">
-      {/* Enhanced Background */}
+      {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-gray-950 via-black to-emerald-950/30" />
-      
-      {/* Animated Background Elements */}
+
+      {/* Animated blobs */}
       <div className="absolute inset-0">
         <motion.div
           className="absolute top-1/4 left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl"
-          animate={{
-            scale: [1, 1.3, 1],
-            opacity: [0.3, 0.7, 0.3],
-            x: [0, 80, 0],
-            y: [0, -50, 0]
-          }}
+          animate={{ scale: [1, 1.3, 1], opacity: [0.3, 0.7, 0.3], x: [0, 80, 0], y: [0, -50, 0] }}
           transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
         />
         <motion.div
           className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl"
-          animate={{
-            scale: [1.2, 1, 1.2],
-            opacity: [0.2, 0.6, 0.2],
-            x: [0, -60, 0],
-            y: [0, 40, 0]
-          }}
+          animate={{ scale: [1.2, 1, 1.2], opacity: [0.2, 0.6, 0.2], x: [0, -60, 0], y: [0, 40, 0] }}
           transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
         />
       </div>
 
-      {/* Floating Particles */}
+      {/* Particles */}
       <div className="absolute inset-0 overflow-hidden">
         {[...Array(12)].map((_, i) => (
           <motion.div
             key={i}
             className="absolute w-1 h-1 bg-emerald-400/30 rounded-full"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-            }}
-            animate={{
-              y: [0, -120, 0],
-              opacity: [0, 1, 0],
-              scale: [0, 1.5, 0]
-            }}
+            style={{ left: `${Math.random() * 100}%`, top: `${Math.random() * 100}%` }}
+            animate={{ y: [0, -120, 0], opacity: [0, 1, 0], scale: [0, 1.5, 0] }}
             transition={{
               duration: 4 + Math.random() * 4,
               repeat: Infinity,
               delay: Math.random() * 4,
-              ease: "easeInOut"
+              ease: "easeInOut",
             }}
           />
         ))}
@@ -187,12 +163,9 @@ export default function Connect() {
         initial="hidden"
         animate={inView ? "visible" : "hidden"}
       >
-        {/* Enhanced Title */}
+        {/* Title */}
         <div className="max-w-[1200px] mx-auto px-6">
-          <motion.div 
-            className="text-center mb-16"
-            variants={titleVariants}
-          >
+          <motion.div className="text-center mb-16" variants={titleVariants}>
             <motion.div
               className="inline-flex items-center gap-4 mb-8"
               initial={{ opacity: 0, y: -20 }}
@@ -206,8 +179,8 @@ export default function Connect() {
                   boxShadow: [
                     "0 0 20px rgba(16,185,129,0.3), inset 0 0 20px rgba(16,185,129,0.1)",
                     "0 0 40px rgba(16,185,129,0.6), inset 0 0 30px rgba(16,185,129,0.2)",
-                    "0 0 20px rgba(16,185,129,0.3), inset 0 0 20px rgba(16,185,129,0.1)"
-                  ]
+                    "0 0 20px rgba(16,185,129,0.3), inset 0 0 20px rgba(16,185,129,0.1)",
+                  ],
                 }}
                 transition={{ duration: 3, repeat: Infinity }}
                 whileHover={{ scale: 1.05, rotate: 1 }}
@@ -217,7 +190,7 @@ export default function Connect() {
               </motion.span>
               <div className="w-16 h-px bg-gradient-to-l from-transparent to-emerald-400" />
             </motion.div>
-            
+
             <motion.h2
               className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white via-emerald-100 to-emerald-300 bg-clip-text text-transparent mb-4"
               initial={{ opacity: 0, y: 20 }}
@@ -226,7 +199,7 @@ export default function Connect() {
             >
               Let's Build Something Amazing
             </motion.h2>
-            
+
             <motion.p
               className="text-gray-400 text-lg max-w-2xl mx-auto"
               initial={{ opacity: 0 }}
@@ -238,17 +211,15 @@ export default function Connect() {
           </motion.div>
         </div>
 
-        {/* Enhanced Links Grid */}
+        {/* Links */}
         <div className="relative">
-          {/* Glassmorphism Container */}
           <div className="max-w-[1200px] mx-auto px-6">
-            <motion.div 
+            <motion.div
               className="relative backdrop-blur-xl bg-white/5 rounded-3xl border border-white/10 p-8 shadow-2xl"
               variants={cardVariants}
             >
-              {/* Inner glow */}
               <div className="absolute inset-2 rounded-2xl border border-emerald-500/20 pointer-events-none" />
-              
+
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
                 {links.map((item, index) => (
                   <motion.a
@@ -257,42 +228,35 @@ export default function Connect() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={item.label}
-                    className={`group relative ${item.bg} ${item.hoverBg} text-white rounded-2xl p-6 flex flex-col items-center justify-center gap-4 transition-all duration-500 border border-white/10 hover:border-emerald-400/50 shadow-lg hover:shadow-2xl overflow-hidden perspective-1000`}
+                    className={`group relative ${item.bg} ${item.hoverBg} text-white rounded-2xl p-6 flex flex-col items-center justify-center gap-4 border border-white/10 hover:border-emerald-400/50 shadow-lg hover:shadow-2xl overflow-hidden`}
                     variants={cardVariants}
-                    whileHover={{
-                      scale: 1.05,
-                      y: -8,
-                      rotateX: 5,
-                      rotateY: 2
-                    }}
-                    whileTap={{ scale: 0.95 }}
-                    transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                    whileHover={{ scale: 1.04, y: -6 }}
+                    whileTap={{ scale: 0.97 }}
+                    transition={{ type: "spring" as const, stiffness: 260, damping: 26 }}
                   >
-                    {/* Glow effect */}
+                    {/* Glow */}
+                    <motion.div className="absolute inset-0 bg-gradient-to-r from-emerald-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+
+                    {/* Icon (smooth hover) */}
                     <motion.div
-                      className="absolute inset-0 bg-gradient-to-r from-emerald-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-                    />
-                    
-                    {/* Icon */}
-                    <motion.div
-                      className="relative z-10 opacity-95 group-hover:scale-110 transition-transform duration-300"
-                      whileHover={{ rotate: 360 }}
-                      transition={{ duration: 0.6 }}
+                      className="relative z-10 opacity-95"
+                      whileHover={{ rotate: 12, scale: 1.08 }}
+                      transition={{ type: "spring" as const, stiffness: 320, damping: 18 }}
+                      style={{ transformOrigin: "50% 50%" }}
                     >
                       {item.right}
                     </motion.div>
-                    
+
                     {/* Label */}
-                    <motion.span 
+                    <motion.span
                       className="relative z-10 font-bold text-lg group-hover:text-emerald-300 transition-colors duration-300"
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: index * 0.1 + 0.3 }}
+                      transition={{ delay: index * 0.08 + 0.25 }}
                     >
                       {item.label}
                     </motion.span>
-                    
-                    {/* Hover border effect */}
+
                     <div className="absolute inset-0 rounded-2xl border-2 border-transparent group-hover:border-emerald-400/50 transition-colors duration-300" />
                   </motion.a>
                 ))}
@@ -300,11 +264,8 @@ export default function Connect() {
             </motion.div>
           </div>
 
-          {/* Enhanced Mail CTA */}
-          <motion.div
-            className="mt-12 max-w-[1200px] mx-auto px-6"
-            variants={cardVariants}
-          >
+          {/* Mail CTA */}
+          <motion.div className="mt-12 max-w-[1200px] mx-auto px-6" variants={cardVariants}>
             <motion.a
               href={`mailto:emilqasimovn1@gmail.com?subject=${encodeURIComponent(
                 "Salam Emil! Görüşmək istəyirəm"
@@ -312,39 +273,24 @@ export default function Connect() {
                 "Salam Emil,\n\nSizinlə əlaqə saxlamaq istəyirəm. Zəhmət olmasa cavablandırın.\n\nHörmətlə,\n[Ad Soyad]"
               )}`}
               className="group relative block w-full bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 rounded-3xl p-8 text-center text-black font-bold text-2xl md:text-3xl shadow-2xl hover:shadow-emerald-500/50 transition-all duration-500 overflow-hidden"
-              whileHover={{ 
-                scale: 1.02, 
-                y: -4,
-                boxShadow: "0 25px 50px rgba(16,185,129,0.4)"
-              }}
+              whileHover={{ scale: 1.02, y: -4, boxShadow: "0 25px 50px rgba(16,185,129,0.4)" }}
               whileTap={{ scale: 0.98 }}
             >
-              {/* Background animation */}
-              <motion.div
-                className="absolute inset-0 bg-gradient-to-r from-emerald-400 to-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-              />
-              
-              {/* Content */}
+              <motion.div className="absolute inset-0 bg-gradient-to-r from-emerald-400 to-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+
               <div className="relative z-10 flex items-center justify-center gap-4">
-                <motion.span
-                  animate={{ x: [0, 5, 0] }}
-                  transition={{ duration: 2, repeat: Infinity }}
-                >
+                <motion.span animate={{ x: [0, 5, 0] }} transition={{ duration: 2, repeat: Infinity }}>
                   SHOOT ME A MAIL
                 </motion.span>
                 <motion.span
                   className="text-3xl"
-                  animate={{ 
-                    rotate: [0, 10, -10, 0],
-                    scale: [1, 1.1, 1]
-                  }}
+                  animate={{ rotate: [0, 10, -10, 0], scale: [1, 1.1, 1] }}
                   transition={{ duration: 2, repeat: Infinity }}
                 >
                   ✉️
                 </motion.span>
               </div>
-              
-              {/* Decorative elements */}
+
               <motion.div
                 className="absolute top-4 left-4 w-3 h-3 bg-white/30 rounded-full"
                 animate={{ scale: [1, 1.5, 1], opacity: [0.3, 0.8, 0.3] }}

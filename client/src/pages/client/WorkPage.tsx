@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { CATEGORIES, PROJECTS, type Project } from "../../types/projectsData";
-import HeroParallax from "../../shared/HeroParallax";
-import ProjectCard from "../../shared/ProjectCard";
+import HeroParallax from "../../shared/components/HeroParallax";
+import ProjectCard from "../../shared/components/ProjectCard";
 
 export default function WorkPage() {
   const [active, setActive] = useState<string>("All");
